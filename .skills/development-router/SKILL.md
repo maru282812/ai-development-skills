@@ -46,6 +46,7 @@ description: >-
 - **Skill ツールでこれらのスキルを呼ばない。** グローバル/プロジェクトに登録されていないため失敗する。必ず上記パスを Read して本文に従う。
 - **スキル間参照も Read で解決する。** 本文中の `[[skill-name]]` や「〜スキルを使う」という指示は、`C:\work\ai-development-skills\.skills\<skill-name>\SKILL.md` を Read して従う（testmaster-run-all のようなオーケストレータも同様）。
 - **プロジェクトローカルのスキルが優先。** 現在のプロジェクトに同じ目的のスキルが登録されている場合（例: ai-tube の aitube-run、ai-person の persona-predict、ai-servey の discovery-brief-writer / discovery-procedure-analyzer）は、そちらを Skill ツールで起動する。
+- **アプリの実装・改修は、本人に動作確認を頼む前に Codex の独立検収へ渡す。** iOS / Android / Unity・ゲーム / AR / Web・PWA のどれでも同じ。手順は `verification-loop` §6、基準は yotto-ops の `docs/app-development-qa.md`。
 - **インデックスに無い名前を発明しない。** 該当スキルが見つからなければ通常対応でよい。
 - スキル本文が見つからない・インデックスと食い違う場合は `.skills/` を ls して現物を確認し、必要なら `node scripts/generate-skill-index.mjs` の再実行をユーザーに提案する。
 

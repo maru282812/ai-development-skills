@@ -161,6 +161,9 @@ fresh session は文脈を持たない。**phase-status.md が唯一の handoff*
 - checker は**指摘して返すだけ**で自分では直さない（修正は maker への再 dispatch）。
 - 返却: `CHECK: pass | minor(<指摘一覧>) | heavy(<論点>)`。
 
+- アプリ（iOS / Android / Unity・ゲーム / AR / Web・PWA）は、全フェーズの後に Codex の独立検収へ渡す（[verification-loop](../verification-loop/SKILL.md) §6）。
+  この checker は同じ側のコードレビューで、Codex が動かして確かめる検収の代わりにならない。
+
 ### Receipt（証拠付き製造記録）
 
 checker が pass したら、親はフェーズ別ログの追記を **Receipt** として完成させる
